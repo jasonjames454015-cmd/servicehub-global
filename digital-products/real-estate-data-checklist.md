@@ -1,9 +1,9 @@
 # Free Public Real Estate Data Research Checklist
 
 **Version:** 0.11 Updated Draft  
-**Date:** 2026-11-29  
+**Date:** 2026-12-01  
 **Use:** Educational / research only. Always verify current public access and comply with site terms. Manual lookup preferred. No scraping behind logins. No paid APIs.  
-**PMMS Note (educational only, not a rate quote):** As of 2026-11-25, Freddie Mac PMMS 30-year fixed 7.21%, 15-year 6.54%. Next weekly release expected ~2026-12-03.
+**PMMS Note (educational only, not a rate quote):** As of 2026-11-25 (verified still current on 2026-12-01), Freddie Mac PMMS 30-year fixed 7.21%, 15-year 6.54%. Next weekly release expected ~2026-12-03.
 
 ## Pre-Flight
 - [ ] Confirm you are using only free, publicly accessible sources (official .gov preferred).
@@ -60,5 +60,5 @@ Search for official portals. Examples of free public access (verified as .gov):
 - No revenue generated. For any future sale only after real buyer interest and further polish.
 - Compliance: Public records only. Do not redistribute raw data in violation of source terms.
 
-**Status:** v0.11 — Updated PMMS educational note to current rates as of 2026-11-25 (30yr 7.21%, 15yr 6.54%). Confirmed free HUD FMR downloads. Free PDF regenerated.  
+**Status:** v0.11 — PMMS educational note verified still current as of 2026-12-01 (30yr 7.21%, 15yr 6.54%). Confirmed free HUD FMR downloads. Free PDF regenerated.  
 **Next:** Further polish or add more jurisdiction examples if needed.
