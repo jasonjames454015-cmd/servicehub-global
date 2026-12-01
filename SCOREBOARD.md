@@ -13,6 +13,8 @@ Live sites:
 ## Progress Log (Real only)
 
 ### 2026-12-01
+- Successfully redeployed updated static landing page to free Netlify tier (https://servicehub-global.netlify.app now shows 2026-12-01 updates and direct free product download links). Deploy ID 6b0ecf566e7b0f1b998631be ready. No cost incurred.
+
 - Verified both free Netlify sites remain live: static https://servicehub-global.netlify.app (200 OK, forms not enabled) and interactive MVP https://servicehub-global-mvp.netlify.app (200 OK, forms enabled).
 - Confirmed MVP waitlist form submissions remain 0 via Netlify API (form id 6ab7c51de447e70008e0ffee, last_submission_at null, submission_count 0). No fabricated leads.
 - Confirmed latest public mortgage data remains Freddie Mac PMMS as of 2026-11-25: 30-year fixed 7.21%, 15-year 6.54%. Source: freddiemac.com/pmms. Educational note only — not a rate quote. Next release expected ~2026-12-03 (Thursday).
