@@ -1,6 +1,6 @@
 # ServiceHub Global - SCOREBOARD
 
-**Last Updated:** 2026-11-29  
+**Last Updated:** 2026-12-01  
 **Status:** Bootstrap phase. No revenue, no clients, no deals yet. All progress is foundational and $0-cost.
 
 ## Project Overview
@@ -11,6 +11,12 @@ Live sites:
 - Interactive MVP: https://servicehub-global-mvp.netlify.app
 
 ## Progress Log (Real only)
+
+### 2026-12-01
+- Verified both free Netlify sites remain live: static https://servicehub-global.netlify.app (200 OK, forms not enabled) and interactive MVP https://servicehub-global-mvp.netlify.app (200 OK, forms enabled).
+- Confirmed MVP waitlist form submissions remain 0 via Netlify API (form id 6ab7c51de447e70008e0ffee, last_submission_at null, submission_count 0). No fabricated leads.
+- Confirmed latest public mortgage data remains Freddie Mac PMMS as of 2026-11-25: 30-year fixed 7.21%, 15-year 6.54%. Source: freddiemac.com/pmms. Educational note only — not a rate quote. Next release expected ~2026-12-03 (Thursday).
+- Improved static landing page with direct free download links to digital products on GitHub (checklist MD/PDF, starter kit). No money spent. No outreach. No fabricated revenue, clients, or metrics.
 
 ### 2026-11-29
 - Verified both free Netlify sites remain live: static https://servicehub-global.netlify.app (200 OK, forms not enabled) and interactive MVP https://servicehub-global-mvp.netlify.app (200 OK, forms enabled).
