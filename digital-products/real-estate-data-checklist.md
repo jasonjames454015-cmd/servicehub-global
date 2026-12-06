@@ -1,9 +1,9 @@
 # Free Public Real Estate Data Research Checklist
 
 **Version:** 0.12 Updated Draft  
-**Date:** 2026-12-05  
+**Date:** 2026-12-06  
 **Use:** Educational / research only. Always verify current public access and comply with site terms. Manual lookup preferred. No scraping behind logins. No paid APIs.  
-**PMMS Note (educational only, not a rate quote):** As of 2026-12-03, Freddie Mac PMMS 30-year fixed 7.21% (unchanged), 15-year 6.50% (down 0.04 from 6.54%). Next weekly release expected ~2026-12-10.
+**PMMS Note (educational only, not a rate quote):** As of 2026-12-03 (still current 2026-12-06), Freddie Mac PMMS 30-year fixed 7.21% (unchanged), 15-year 6.50% (down 0.04 from 6.54%). Next weekly release expected ~2026-12-10.
 
 ## Pre-Flight
 - [ ] Confirm you are using only free, publicly accessible sources (official .gov preferred).
@@ -42,7 +42,7 @@ Search for official portals. Examples of free public access (verified as .gov):
 - [ ] data.gov: search "housing", "real property", "parcel".
 - [ ] HUD User: https://www.huduser.gov/portal/datasets/fmr.html (Fair Market Rents FY2026/FY2027 free downloads; also 50th percentile rents).
 - [ ] FHFA House Price Index: https://www.fhfa.gov/data (downloadable HPI).
-- [ ] Freddie Mac PMMS (educational rates only): https://www.freddiemac.com/pmms — as of 2026-12-03: 30-year fixed 7.21% (unchanged), 15-year 6.50% (down 0.04 from prior week). Not a quote; check latest Thursday release. Source: freddiemac.com/pmms. Next expected ~2026-12-10.
+- [ ] Freddie Mac PMMS (educational rates only): https://www.freddiemac.com/pmms — as of 2026-12-03 (still current): 30-year fixed 7.21% (unchanged), 15-year 6.50% (down 0.04 from prior week). Not a quote; check latest Thursday release. Source: freddiemac.com/pmms. Next expected ~2026-12-10.
 - [ ] USGS Authoritative Source Parcel Viewer (index of free parcel publishers): useful starting point to find county portals.  
 - [ ] OpenFEMA datasets (public, no login): https://www.fema.gov/about/openfema/data-sets — housing assistance, NFIP, disaster data.
 - [ ] Local treasurer/tax collector sites for tax status (official .gov).
@@ -60,5 +60,5 @@ Search for official portals. Examples of free public access (verified as .gov):
 - No revenue generated. For any future sale only after real buyer interest and further polish.
 - Compliance: Public records only. Do not redistribute raw data in violation of source terms.
 
-**Status:** v0.12 — PMMS educational note updated to current as of 2026-12-03 (30yr 7.21%, 15yr 6.50%). Confirmed free HUD FMR downloads. Free PDF to be regenerated on next deploy.  
-**Next:** Further polish or add more jurisdiction examples if needed.
+**Status:** v0.12 — PMMS educational note confirmed current as of 2026-12-06 (30yr 7.21%, 15yr 6.50% from 2026-12-03 release). Confirmed free HUD FMR downloads. Free PDF available.  
+**Next:** Further polish or add more jurisdiction examples if needed. Monitor for next PMMS release ~2026-12-10.
