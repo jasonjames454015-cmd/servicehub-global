@@ -1,6 +1,6 @@
 # ServiceHub Global - SCOREBOARD
 
-**Last Updated:** 2026-12-05  
+**Last Updated:** 2026-12-06  
 **Status:** Bootstrap phase. No revenue, no clients, no deals yet. All progress is foundational and $0-cost.
 
 ## Project Overview
@@ -11,6 +11,13 @@ Live sites:
 - Interactive MVP: https://servicehub-global-mvp.netlify.app
 
 ## Progress Log (Real only)
+
+### 2026-12-06
+- Verified both free Netlify sites remain live: static https://servicehub-global.netlify.app (200 OK) and interactive MVP https://servicehub-global-mvp.netlify.app (200 OK, forms enabled).
+- Confirmed latest public mortgage data remains Freddie Mac PMMS as of 2026-12-03: 30-year fixed 7.21% (unchanged), 15-year 6.50%. Source: freddiemac.com/pmms. Educational note only — not a rate quote. Next release expected ~2026-12-10 (Thursday). No new data since last check.
+- Confirmed MVP waitlist form submissions remain 0 via Netlify API (form id 6ab7c51de447e70008e0ffee, last_submission_at null, submission_count 0). No fabricated leads.
+- Updated SCOREBOARD, research notes, digital product status, and static landing page with current date confirmation. No money spent. No outreach. No fabricated revenue, clients, or metrics.
+- GitHub Pages workflow remains ready (source setting still pending in repo Settings).
 
 ### 2026-12-05
 - Verified both free Netlify sites remain live: static https://servicehub-global.netlify.app (200 OK) and interactive MVP https://servicehub-global-mvp.netlify.app (200 OK, forms enabled, local counts show 0 activity).
@@ -45,7 +52,7 @@ Live sites:
 (Previous entries preserved in history.)
 
 ## Revenue & Clients
-None. Do not list any until real. Live site waitlist submissions: 0 (last verified 2026-12-05; consistent with prior Netlify API checks showing submission_count 0, last_submission_at null).
+None. Do not list any until real. Live site waitlist submissions: 0 (last verified 2026-12-06; consistent with prior Netlify API checks showing submission_count 0, last_submission_at null).
 
 ## Next Priority Tasks ($0 only)
 1. Set repo Settings > Pages > Source to "GitHub Actions" to activate the free deploy workflow (for servicehub-global).
