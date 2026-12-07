@@ -16,7 +16,7 @@
    - Flood zone / FEMA free tools
    - Sources list with links
    - Compliance notes (public records only)
-   - **Status (2026-12-06):** v0.12 confirmed current with PMMS as of 2026-12-03: 30yr 7.21% / 15yr 6.50% (still latest). Free PDF available. No changes needed until next PMMS release.
+   - **Status (2026-12-07):** v0.12 confirmed current with PMMS as of 2026-12-03: 30yr 7.21% / 15yr 6.50% (still latest). Free PDF available. No changes needed until next PMMS release.
 
 3. **Local Service Directory Launch Guide**
    - How to build and populate a free directory
