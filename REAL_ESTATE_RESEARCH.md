@@ -34,4 +34,4 @@
 Turn the above into a downloadable checklist or template for investors/researchers. Sell as digital product once polished. All based on public info.
 
 **Status:** Research notes only. No data downloaded or tools built yet.  
-**Latest educational PMMS (not a quote, verified as of 2026-12-07):** 30-year fixed 7.21%, 15-year 6.50% as of 2026-12-03 (still latest). Source: freddiemac.com/pmms. Next release ~2026-12-10.
+**Latest educational PMMS (not a quote, verified as of 2026-12-11):** 30-year fixed 7.23%, 15-year 6.51% as of 2026-12-10. Source: freddiemac.com/pmms. Next release ~2026-12-17.
