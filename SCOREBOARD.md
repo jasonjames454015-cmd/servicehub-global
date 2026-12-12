@@ -1,6 +1,6 @@
 # ServiceHub Global - SCOREBOARD
 
-**Last Updated:** 2026-12-11  
+**Last Updated:** 2026-12-12  
 **Status:** Bootstrap phase. No revenue, no clients, no deals yet. All progress is foundational and $0-cost.
 
 ## Project Overview
@@ -11,6 +11,14 @@ Live sites:
 - Interactive MVP: https://servicehub-global-mvp.netlify.app (200 OK, forms enabled)
 
 ## Progress Log (Real only)
+
+### 2026-12-12
+- Verified static site remains live and serving current content: https://servicehub-global.netlify.app (200 OK).
+- Verified interactive MVP remains live: https://servicehub-global-mvp.netlify.app (200 OK, forms enabled, localStorage activity tracking active).
+- Confirmed Netlify waitlist form submissions remain 0 (form id 6ab7c51de447e70008e0ffee, last_submission_at null, submission_count 0). No fabricated leads.
+- Confirmed Freddie Mac PMMS still current as of 2026-12-10: 30-year fixed 7.23%, 15-year 6.51%. Source: freddiemac.com/pmms. Educational note only — not a rate quote. Next release expected ~2026-12-17. No new weekly data.
+- Updated SCOREBOARD with verification. No money spent. No outreach. No fabricated revenue, clients, or metrics.
+- GitHub Pages workflow remains ready (source setting still pending in repo Settings).
 
 ### 2026-12-11
 - Verified static site root now returns 200 OK at https://servicehub-global.netlify.app with current content (previous 404 resolved by Dec 10 deploy).
@@ -38,7 +46,7 @@ Live sites:
 (Previous entries preserved in history.)
 
 ## Revenue & Clients
-None. Do not list any until real. Live site waitlist submissions: 0 (last verified 2026-12-11).
+None. Do not list any until real. Live site waitlist submissions: 0 (last verified 2026-12-12).
 
 ## Next Priority Tasks ($0 only)
 1. Enable GitHub Pages (repo Settings > Pages > Source = GitHub Actions) for free alternative deploy.
