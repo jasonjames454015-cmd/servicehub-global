@@ -18,7 +18,7 @@ Live sites:
 - Confirmed Netlify waitlist form submissions remain 0 (form id 6ab7c51de447e70008e0ffee, last_submission_at null, submission_count 0). No fabricated leads.
 - Confirmed Freddie Mac PMMS still current as of 2026-12-10: 30-year fixed 7.23%, 15-year 6.51%. Source: freddiemac.com/pmms. Educational note only — not a rate quote. Next release expected ~2026-12-17. No new weekly data.
 - Updated digital product checklist to v0.13 (added Harris County TX and Miami-Dade FL assessor examples + BLS free data note). Updated landing page status date and notes. No money spent. No outreach. No fabricated revenue, clients, or metrics.
-- GitHub Pages workflow remains ready (source setting still pending in repo Settings).
+- Deployed updated static site to Netlify free tier (deploy ID 6b1e9e0d4ae59bb59e1837a7, state ready, published https://servicehub-global.netlify.app). GitHub Pages workflow remains ready (source setting still pending in repo Settings).
 
 ### 2026-12-12
 - Verified static site remains live and serving current content: https://servicehub-global.netlify.app (200 OK).
