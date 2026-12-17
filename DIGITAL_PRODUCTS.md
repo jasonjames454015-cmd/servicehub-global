@@ -8,7 +8,7 @@
    - Pricing guide worksheet
    - Client communication scripts
    - Sample one-page HTML structure
-   - **Status (2026-10-23):** v0.4 expanded draft in digital-products/service-provider-starter-kit.md. Added PMMS educational note and reinforced GitHub Pages guidance. Free only.
+   - **Status (2026-12-17):** Free draft remains available. No changes this cycle.
 
 2. **Free Public Real Estate Data Research Checklist**
    - Step-by-step: how to pull county assessor data
@@ -16,7 +16,7 @@
    - Flood zone / FEMA free tools
    - Sources list with links
    - Compliance notes (public records only)
-   - **Status (2026-12-11):** v0.12 confirmed current with PMMS as of 2026-12-10: 30yr 7.23% / 15yr 6.51%. Free PDF available. No changes needed until next PMMS release (~2026-12-17).
+   - **Status (2026-12-17):** v0.14 local update with current date and confirmed PMMS (as of 2026-12-10: 30yr 7.23% / 15yr 6.51%). Free PDF available. Next release expected today.
 
 3. **Local Service Directory Launch Guide**
    - How to build and populate a free directory
