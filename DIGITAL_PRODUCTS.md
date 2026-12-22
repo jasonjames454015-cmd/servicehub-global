@@ -8,7 +8,7 @@
    - Pricing guide worksheet
    - Client communication scripts
    - Sample one-page HTML structure
-   - **Status (2026-12-17):** Free draft remains available. No changes this cycle.
+   - **Status (2026-12-22):** Free draft remains available. No changes this cycle.
 
 2. **Free Public Real Estate Data Research Checklist**
    - Step-by-step: how to pull county assessor data
@@ -16,7 +16,7 @@
    - Flood zone / FEMA free tools
    - Sources list with links
    - Compliance notes (public records only)
-   - **Status (2026-12-17):** v0.14 local update with current date and confirmed PMMS (as of 2026-12-10: 30yr 7.23% / 15yr 6.51%). Free PDF available. Next release expected today.
+   - **Status (2026-12-22):** v0.15 update with current date and confirmed PMMS (as of 2026-12-17: 30yr 7.15% / 15yr 6.55%). Free PDF available. Next release expected ~2026-12-24.
 
 3. **Local Service Directory Launch Guide**
    - How to build and populate a free directory
