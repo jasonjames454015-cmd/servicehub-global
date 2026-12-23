@@ -1,7 +1,7 @@
 # Free Public Real Estate Data Research Checklist
 
-**Version:** 0.15 Updated Draft  
-**Date:** 2026-12-22  
+**Version:** 0.16 Updated Draft  
+**Date:** 2026-12-23  
 **Use:** Educational / research only. Always verify current public access and comply with site terms. Manual lookup preferred. No scraping behind logins. No paid APIs.  
 **PMMS Note (educational only, not a rate quote):** As of 2026-12-17 release, Freddie Mac PMMS 30-year fixed 7.15%, 15-year 6.55%. Next weekly release expected ~2026-12-24. Source: freddiemac.com/pmms.
 
@@ -44,7 +44,7 @@ Search for official portals. Examples of free public access (verified as .gov):
 
 ## Step 5: Additional Free Sources
 - [ ] data.gov: search "housing", "real property", "parcel".
-- [ ] HUD User: https://www.huduser.gov/portal/datasets/fmr.html (Fair Market Rents FY2026/FY2027 free downloads; also 50th percentile rents).
+- [ ] HUD User: https://www.huduser.gov/portal/datasets/fmr.html (Fair Market Rents FY2026 free downloads, documentation system, Small Area FMRs, and 50th percentile rents; effective Oct 1, 2025).
 - [ ] FHFA House Price Index: https://www.fhfa.gov/data (downloadable HPI).
 - [ ] Freddie Mac PMMS (educational rates only): https://www.freddiemac.com/pmms — as of 2026-12-17: 30-year fixed 7.15%, 15-year 6.55%. Not a quote; check latest Thursday release. Source: freddiemac.com/pmms. Next expected ~2026-12-24.
 - [ ] USGS Authoritative Source Parcel Viewer (index of free parcel publishers): useful starting point to find county portals.  
@@ -64,5 +64,5 @@ Search for official portals. Examples of free public access (verified as .gov):
 - No revenue generated. For any future sale only after real buyer interest and further polish.
 - Compliance: Public records only. Do not redistribute raw data in violation of source terms.
 
-**Status:** v0.15 — PMMS educational note updated to 2026-12-17 release (30yr 7.15%, 15yr 6.55%). Date and notes refreshed. Free PDF to be regenerated if needed.  
+**Status:** v0.16 — Date refreshed to 2026-12-23. PMMS educational note confirmed current (as of 2026-12-17 release: 30yr 7.15%, 15yr 6.55%). Added explicit free HUD FY2026 FMR download note. Free PDF to be regenerated if needed.  
 **Next:** Monitor for next PMMS release ~2026-12-24. Further polish or add more jurisdiction examples if needed.
