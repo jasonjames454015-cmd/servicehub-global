@@ -16,7 +16,7 @@
 
 ### 3. Federal Portals
 - data.gov: searchable catalog of government datasets.
-- HUD: fair market rents (FY2026 and FY2027 available), assisted housing data (huduser.gov/portal/datasets/fmr.html — free downloads, lookups, documentation).
+- HUD: fair market rents (FY2026 free downloads, documentation, Small Area FMRs at huduser.gov/portal/datasets/fmr.html), assisted housing data.
 - FEMA: National Flood Hazard Layer (public map viewer).
 - FHFA House Price Index (free public data downloads).
 
@@ -34,4 +34,4 @@
 Turn the above into a downloadable checklist or template for investors/researchers. Sell as digital product once polished. All based on public info.
 
 **Status:** Research notes only. No data downloaded or tools built yet.  
-**Latest educational PMMS (not a quote, verified as of 2026-12-22):** 30-year fixed 7.15%, 15-year 6.55% as of 2026-12-17 release. Source: freddiemac.com/pmms. Next release ~2026-12-24.
+**Latest educational PMMS (not a quote, verified as of 2026-12-23):** 30-year fixed 7.15%, 15-year 6.55% as of 2026-12-17 release. Source: freddiemac.com/pmms. Next release ~2026-12-24.
