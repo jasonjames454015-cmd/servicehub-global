@@ -1,6 +1,6 @@
 # ServiceHub Global - SCOREBOARD
 
-**Last Updated:** 2026-12-22  
+**Last Updated:** 2026-12-23  
 **Status:** Bootstrap phase. No revenue, no clients, no deals yet. All progress is foundational and $0-cost.
 
 ## Project Overview
@@ -11,6 +11,14 @@ Live sites:
 - Interactive MVP: https://servicehub-global-mvp.netlify.app (200 OK, forms enabled)
 
 ## Progress Log (Real only)
+
+### 2026-12-23
+- Verified static site remains live: https://servicehub-global.netlify.app (200 OK).
+- Verified interactive MVP remains live: https://servicehub-global-mvp.netlify.app (200 OK). Waitlist submissions remain 0 (last verified 2026-12-22; no new confirmation of submissions this cycle, none fabricated).
+- Confirmed Freddie Mac PMMS educational note still current: as of 2026-12-17 release, 30-year fixed 7.15%, 15-year 6.55%. Source: freddiemac.com/pmms. Next release expected ~2026-12-24 (tomorrow). Educational only — not a rate quote.
+- GitHub Pages alternative (https://jasonjames454015-cmd.github.io/servicehub-global/) returns 404; Pages source not yet enabled in repo Settings (workflow ready). Netlify remains primary free deploy.
+- Refreshed landing page dates and checklist note to v0.16. Confirmed HUD FY2026 FMRs freely available at huduser.gov.
+- No money spent. No outreach. No fabricated revenue, clients, or metrics. All free sources and tools.
 
 ### 2026-12-22
 - Verified static site remains live: https://servicehub-global.netlify.app.
@@ -25,17 +33,17 @@ Live sites:
 (Previous entries preserved in history.)
 
 ## Revenue & Clients
-None. Do not list any until real. Live site waitlist submissions: 0 (last verified 2026-12-22).
+None. Do not list any until real. Live site waitlist submissions: 0 (last verified 2026-12-22; not re-checked for new submissions this cycle).
 
 ## Next Priority Tasks ($0 only)
 1. Monitor for next PMMS release (~2026-12-24) and update notes if changed.
-2. Enable GitHub Pages (repo Settings > Pages > Source = GitHub Actions) for free alternative deploy if not already active.
+2. Enable GitHub Pages (repo Settings > Pages > Source = GitHub Actions) for free alternative deploy (currently 404).
 3. Further polish digital products (e.g., add more free source examples, improve formatting).
 4. Explore additional $0 service revenue paths: free lead magnets driving manual service inquiries (research support, template customization).
 5. Check Netlify form submissions periodically for real leads.
 
 ## Blockers
-None critical. Free tools available. Public repo ready for updates.
+None critical. Free tools available. Public repo ready for updates. GitHub Pages not yet activated in Settings.
 
 ## Notes
 - Never fabricate revenue, clients, deals, or contacts.
