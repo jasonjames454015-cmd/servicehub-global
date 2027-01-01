@@ -1,9 +1,9 @@
 # Free Public Real Estate Data Research Checklist
 
-**Version:** 0.19 Updated Draft  
-**Date:** 2026-12-30  
+**Version:** 0.20 Updated Draft  
+**Date:** 2027-01-01  
 **Use:** Educational / research only. Always verify current public access and comply with site terms. Manual lookup preferred. No scraping behind logins. No paid APIs.  
-**PMMS Note (educational only, not a rate quote):** As of 2026-12-24 release, Freddie Mac PMMS 30-year fixed 7.21%, 15-year 6.59%. Next weekly release expected 2026-12-31. Source: freddiemac.com/pmms.
+**PMMS Note (educational only, not a rate quote):** As of 2026-12-31 release, Freddie Mac PMMS 30-year fixed 7.25%, 15-year 6.63%. Next weekly release expected 2027-01-07. Source: freddiemac.com/pmms.
 
 ## Pre-Flight
 - [ ] Confirm you are using only free, publicly accessible sources (official .gov preferred).
@@ -47,7 +47,7 @@ Search for official portals. Examples of free public access (verified as .gov):
 - [ ] data.gov: search "housing", "real property", "parcel".
 - [ ] HUD User: https://www.huduser.gov/portal/datasets/fmr.html (Fair Market Rents FY2026 free downloads, documentation system, Small Area FMRs, and 50th percentile rents; effective Oct 1, 2025).
 - [ ] FHFA House Price Index: https://www.fhfa.gov/data (downloadable HPI).
-- [ ] Freddie Mac PMMS (educational rates only): https://www.freddiemac.com/pmms — as of 2026-12-24: 30-year fixed 7.21%, 15-year 6.59%. Not a quote; check latest Thursday release. Source: freddiemac.com/pmms. Next expected 2026-12-31.
+- [ ] Freddie Mac PMMS (educational rates only): https://www.freddiemac.com/pmms — as of 2026-12-31: 30-year fixed 7.25%, 15-year 6.63%. Not a quote; check latest Thursday release. Source: freddiemac.com/pmms. Next expected 2027-01-07.
 - [ ] USGS Authoritative Source Parcel Viewer (index of free parcel publishers): useful starting point to find county portals.  
 - [ ] BLS CPI or employment data for local economic context (free): https://www.bls.gov/data/
 - [ ] Local treasurer/tax collector sites for tax status (official .gov).
@@ -80,5 +80,5 @@ Sources & Access Dates:
 - No revenue generated. For any future sale only after real buyer interest and further polish.
 - Compliance: Public records only. Do not redistribute raw data in violation of source terms.
 
-**Status:** v0.19 — Date refreshed to 2026-12-30. Added NYC ACRIS free public portal example. PMMS educational note confirmed current (as of 2026-12-24 release: 30yr 7.21%, 15yr 6.59%). Free PDF to be regenerated if needed.  
-**Next:** Monitor for next PMMS release 2026-12-31. Further polish or add more jurisdiction examples if needed.
+**Status:** v0.20 — Date refreshed to 2027-01-01. PMMS educational note updated to Dec 31, 2026 release (30yr 7.25%, 15yr 6.63%). Free PDF to be regenerated if needed.  
+**Next:** Monitor for next PMMS release 2027-01-07. Further polish or add more jurisdiction examples if needed.
