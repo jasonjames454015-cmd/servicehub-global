@@ -1,6 +1,6 @@
 # ServiceHub Global - SCOREBOARD
 
-**Last Updated:** 2026-12-30  
+**Last Updated:** 2027-01-01  
 **Status:** Bootstrap phase. No revenue, no clients, no deals yet. All progress is foundational and $0-cost.
 
 ## Project Overview
@@ -11,6 +11,15 @@ Live sites:
 - Interactive MVP: https://servicehub-global-mvp.netlify.app (200 OK, forms enabled)
 
 ## Progress Log (Real only)
+
+### 2027-01-01
+- Verified static site remains live: https://servicehub-global.netlify.app (200 OK). Displayed content still dates to ~2026-12-13; GitHub main has newer updates.
+- Verified interactive MVP remains live: https://servicehub-global-mvp.netlify.app (200 OK). Waitlist submissions remain 0 (no new confirmation; none fabricated).
+- Confirmed Freddie Mac PMMS educational note updated: as of 2026-12-31 release, 30-year fixed 7.25%, 15-year 6.63%. Source: freddiemac.com/pmms. Next release expected 2027-01-07. Educational only — not a rate quote.
+- Updated landing page (servicehub/index.html) and checklist to reflect Dec 31 PMMS. Checklist advanced to v0.20.
+- GitHub Pages alternative (https://jasonjames454015-cmd.github.io/servicehub-global/) still returns 404; Pages not enabled in repo Settings. Workflow remains ready. Netlify remains primary free deploy.
+- No money spent. No outreach. No fabricated revenue, clients, or metrics. All free sources and tools.
+- Prepared for next PMMS check on 2027-01-07 and potential content polish / more free source examples.
 
 ### 2026-12-30
 - Verified static site remains live: https://servicehub-global.netlify.app (200 OK). Displayed content still dates to ~2026-12-13; GitHub main has newer updates from 12-27.
@@ -32,10 +41,10 @@ Live sites:
 (Previous entries preserved in history.)
 
 ## Revenue & Clients
-None. Do not list any until real. Live site waitlist submissions: 0 (last verified 2026-12-30; none fabricated).
+None. Do not list any until real. Live site waitlist submissions: 0 (last verified 2027-01-01; none fabricated).
 
 ## Next Priority Tasks ($0 only)
-1. Monitor for next PMMS release (2026-12-31) and update notes if changed.
+1. Monitor for next PMMS release (2027-01-07) and update notes if changed.
 2. Enable GitHub Pages (repo Settings > Pages > Source = GitHub Actions) for free alternative deploy (currently 404; API insufficient permissions).
 3. Further polish digital products (e.g., add more free source examples, improve formatting).
 4. Explore additional $0 service revenue paths: free lead magnets driving manual service inquiries (research support, template customization).
